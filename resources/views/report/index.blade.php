@@ -10,7 +10,7 @@
             <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
                 <div class="p-6 text-gray-900">
                     
-                    <a href="{{ route('reports.create') }}" class="inline-block mb-4 px-4 py-2 bg-blue-500 text-white rounded">Создать заявку</a>
+                    <a href="{{ route('reports.create') }}" class="inline-block mb-4 px-4 py-2 bg-gray-500 text-white rounded">Создать заявку</a>
 
                     <table class="min-w-full divide-y divide-gray-200">
                         <thead class="bg-gray-50">
