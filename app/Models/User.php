@@ -29,4 +29,14 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    protected $fillable = [
+        'name',
+        'lastname',
+        'middlename',
+        'email',
+        'login',
+        'tel',
+        'password',
+    ];
 }
